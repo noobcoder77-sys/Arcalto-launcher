@@ -17,4 +17,17 @@ This is preparation for an initial public preview, not a released or signed inst
 See [CHANGELOG.md](CHANGELOG.md) for the real pre-publication milestones.
 
 ## Español
-Arcalto reúne tus juegos en una interfaz de consola y ofrece ajustes opcionales y reversibles para preparar Windows antes de jugar. No promete aumentos de FPS sin mediciones. La publicación inicial está pendiente de revisión y elección de licencia.
+Arcalto reúne tus juegos en una interfaz de consola y ofrece ajustes opcionales y reversibles para preparar Windows antes de jugar. No promete aumentos de FPS sin mediciones. La publicación inicial está pendiente de revisión final. La interfaz y el instalador están actualmente en español.
+
+## License / Licencia
+
+Copyright (C) 2026 noobcoder77-sys.
+
+Arcalto is distributed under the GNU General Public License, version 3 (GPL-3.0-only); see [LICENSE](LICENSE). The software is provided without warranty. Third-party games, artwork, trademarks and storefronts are not covered by this license.
+
+## Roadmap / Próximos pasos
+
+- Selector de idioma en el instalador y traducciones de la interfaz (español e inglés como punto de partida).
+- Medición de rendimiento y consumo en equipos distintos.
+- Revisión de seguridad y recuperación de ajustes de Windows antes de distribución pública.
+
