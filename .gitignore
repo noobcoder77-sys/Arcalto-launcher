@@ -1,0 +1,14 @@
+# Local state, private accounts and media
+cuentas/
+datos.json*
+*.log
+medios/
+.obsidian/
+Panel/
+revision/
+*.exe
+*.dll
+*.pdb
+bin/
+obj/
+.env*
